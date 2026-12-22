@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Primeiro Site HTML | Desafio de Projeto</title>
+ 
+</head>
+<body>
+  <header id="inicio">
+    <h1>Meu Primeiro Site em HTML</h1>
+    <p>Desafio de Projeto: explorando as principais <strong>tags HTML</strong>.</p>
+    <p><small>Um projeto simples para praticar a estrutura de uma página web.</small></p>
+  </header>
+
+  <main>
+    <nav class="mapa" aria-label="Mapa do site">
+      <h2>🗺️ Mapa do site</h2>
+      <p>Selecione um tópico para ir diretamente à seção:</p>
+      <ol>
+        <li><a href="#historia">História da Internet</a></li>
+        <li><a href="#estrutura">Estrutura do HTML</a></li>
+        <li><a href="#formatacao">Formatação de texto</a></li>
+        <li><a href="#listas">Listas e links</a></li>
+        <li><a href="#tagsextras">Tags extras</a></li>
+        <li><a href="#referencias">Referências</a></li>
+      </ol>
+    </nav>
+    <hr>
+
+    <section id="historia">
+      <h2>1. História da Internet</h2>
+      <small><a href="#inicio">↑ Voltar</a></small>
+      <p>A Internet conecta computadores e pessoas ao redor do mundo. 
+        Isso nós ja sabemos mas sua historia vem a muito tempo atrás.
+         <p> Vamos viajar um pouco na história da internet e conhecer os principais marcos que levaram à criação da web como a conhecemos atualmente.</p>
+        <ul>
+          <li>1969: A ARPANET, a primeira rede de computadores, é criada nos Estados Unidos.</li>
+          <li>1971: O primeiro e-mail é enviado.</li>
+          <li>1983: O protocolo TCP/IP é adotado como padrão para a ARPANET.</li>
+          <li>1989: Tim Berners-Lee propõe a World Wide Web (WWW).</li>
+          <li>1991: A primeira página web é lançada.</li>
+          <li>1993: O navegador Mosaic populariza a web.</li>
+          <li>1995: Lançamento do Internet Explorer e do Netscape Navigator.</li>
+          <li>2004: Surge o conceito de Web 2.0, com redes sociais e conteúdo gerado pelos usuários.</li>
+          <li>2010: A internet móvel se torna popular com smartphones e tablets.</li>
+        
+        
+      <h3>Por que aprender HTML?</h3>
+      <p>O <abbr title="HyperText Markup Language">HTML</abbr> organiza o conteúdo de uma página utilizando elementos chamados de <i>tags</i>.</p>
+      <blockquote>“Aprender HTML é dar o primeiro passo para construir páginas na web.”</blockquote>
+    </section>
+    <hr>
+
+    <section id="estrutura">
+      <h2>2. Estrutura e títulos</h2>
+      <small><a href="#inicio">↑ Voltar</a></small>
+      <p>Os títulos são organizados em níveis, de <strong>h1</strong> até <strong>h6</strong>:</p>
+      Sendo que a maioria dos sites usam apenas h1, h2 e h3.
+      <p>O título principal da página deve ser marcado com a tag <strong>h1</strong>, enquanto os subtítulos podem ser marcados com <strong>h2</strong> e <strong>h3</strong>. 
+        É importante manter uma hierarquia adequada para melhorar a acessibilidade e a compreensão do conteúdo.</p>
+      <h3>Exemplo de título h3</h3>
+      <h4>Exemplo de título h4</h4>
+      <h5>Exemplo de título h5</h5>
+      <h6>Exemplo de título h6</h6>
+      <p>A tag <strong>p</strong> cria parágrafos e a tag <strong>hr</strong> separa conteúdos por uma linha horizontal.</p>
+    </section>
+    <hr>
+
+    <section id="formatacao">
+      <h2>3. Formatação de texto</h2>
+      <small><a href="#inicio">↑ Voltar</a></small>
+      <ul>
+        <li><strong>strong:</strong> destaca um trecho com importância.</li>
+        <li><i>i:</i> exibe um trecho em itálico.</li>
+        <li><u>u:</u> sublinha um trecho.</li>
+        <li><mark>mark:</mark> marca um trecho com destaque.</li>
+        <li><small>small:</small> exibe observações menores.</li>
+        <li><del>del:</del> indica um texto removido.</li>
+      </ul>
+      <p>A tag <strong>sub</strong> representa texto subscrito, como H<sub>2</sub>O. A tag <strong>sup</strong> representa sobrescrito, como 2<sup>3</sup> = 8.</p>
+    </section>
+    <hr>
+
+    <section id="listas">
+      <h2>4. Listas e links</h2>
+      <small><a href="#inicio">↑ Voltar</a></small>
+      <h3>Lista ordenada (ol)</h3>
+      <ol>
+        <li>Criar um arquivo index.html.</li>
+        <li>Adicionar títulos e parágrafos.</li>
+        <li>Abrir o arquivo no navegador.</li>
+      </ol>
+      <h3>Lista não ordenada (ul)</h3>
+      <ul>
+        <li>HTML: estrutura.</li>
+        <li>CSS: aparência.</li>
+        <li>JavaScript: interatividade.</li>
+      </ul>
+      <p>A tag <strong>a</strong> cria links. Exemplo: <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" target="_blank" rel="noopener noreferrer">Aprenda HTML na MDN</a>.</p>
+    </section>
+    <hr>
+
+    <section id="tagsextras">
+      <h2>5. Tags extras pesquisadas</h2>
+      <small><a href="#inicio">↑ Voltar</a></small>
+      <h3>font</h3>
+      <p><font color="darkred" size="4">Este texto usa a tag font para alterar cor e tamanho.</font></p>
+      <p><small>Atenção: <strong>font</strong> é obsoleta no HTML moderno. Ela aparece aqui apenas para cumprir o exercício; em projetos reais, prefira CSS.</small></p>
+      <h3>del</h3>
+      <p>Antes: <del>HTML serve para programar toda a lógica</del>. Correção: HTML é uma linguagem de marcação.</p>
+      <h3>abbr</h3>
+      <p><abbr title="Cascading Style Sheets">CSS</abbr> é a linguagem usada para definir a aparência da página. Passe o mouse sobre a sigla para ver o significado.</p>
+      <h3>p</h3>
+      <p>Esta tag define um parágrafo e ajuda a separar ideias para facilitar a leitura.</p>
+    </section>
+    <hr>
+
+    <section id="referencias">
+      <h2>6. Referências</h2>
+           <ul>
+        <li><a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" target="_blank" rel="noopener noreferrer">MDN: HTML</a></li>
+        <li><a href="https://www.w3schools.com/html/" target="_blank" rel="noopener noreferrer">W3Schools: HTML Tutorial</a></li>
+      </ul>
+      <p><a href="#inicio">↑ Voltar ao início</a></p>
+    </section>
+  </main>
+  <footer><small>Desafio de Projeto HTML | Página feita para fins de aprendizagem.</small></footer>
+</body>
+</html>
